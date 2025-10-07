@@ -1,0 +1,21 @@
+/* Reset and base styles for Google Search Clone */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  color: #202124;
+}
+input, button {
+  font-family: inherit;
+}
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+
